@@ -1,0 +1,25 @@
+Resume
+============================
+
+Name: dgfg
+Address: gfdjgjh
+Phone: 2345567890
+Email: abcd@gmail.com
+
+Education:
+btech
+
+Experience:
+coding
+
+Skills:
+java
+
+Achievements:
+twss
+
+Hobbies:
+fhgjhk
+
+============================
+End of Resume
